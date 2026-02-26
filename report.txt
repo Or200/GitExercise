@@ -1,4 +1,20 @@
-Title
-Water: 40
-Fuel: 15
-Ammo: 120
+Base Seven Stars
+
+
+TIMPSTAMP:
+============
+26/02/2026
+
+
+RESOURCES:
+============
+Water: 0
+Fuel:  0
+Ammo:  0
+
+
+NOTES:
+============
+bla blewpodsmf mewk lmg;wmd kewqf rw ,wes;mw erwgmw
+erw gplmewgf wepo[mg mpewjmfwe [krwg[p p[g k
+ewkgf pkw
